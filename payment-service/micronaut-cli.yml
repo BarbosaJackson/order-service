@@ -1,0 +1,6 @@
+applicationType: default
+defaultPackage: com.payment
+testFramework: junit
+sourceLanguage: java
+buildTool: gradle
+features: [app-name, gradle, guice, http-client, http-server-jdk, java, java-application, junit, kafka, logback, micronaut-aot, micronaut-build, micronaut-http-validation, properties, readme, serialization-jackson, shade, static-resources, test-resources]
